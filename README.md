@@ -1,198 +1,141 @@
-<h1 align="center">Hi 👋, I'm Krishna Yamsalwar</h1>
+<div align="center">
 
-<h3 align="center">
-AI Engineer • Backend Developer 
-</h3>
+# Hey, I'm Krishna Yamsalwar 👋
 
-<p align="center">
-Building AI-powered products that solve real-world problems.
-</p>
+**AI Engineer · Backend Developer **
+
+*Building AI-powered products that actually solve real-world problems.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-yamsalwar-728779336/)
+[![Email](https://img.shields.io/badge/Gmail-yamsalwarkrishna@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:yamsalwarkrishna@gmail.com)
+
+</div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-🎓 B.Tech CSE (AI & ML) @ Vishwakarma Institute of Technology, Pune (CGPA: 9.13)
+🎓 B.Tech CSE (AI & ML) @ **Vishwakarma Institute of Technology, Pune** — CGPA: **9.13**
 
-💡 Passionate about
+I enjoy building production-ready software at the intersection of AI and scalable backend systems — the kind that ships, not just demos. From multi-agent architectures to real-time proctoring systems, I like taking on problems that are technically meaty and genuinely useful.
 
-- Artificial Intelligence
-- Backend Development
-- Cybersecurity
-- Multi-Agent Systems
-- SaaS Products
-- Cloud Technologies
+**What I'm currently exploring:**
 
-I enjoy building production-ready software that combines AI with scalable backend systems.
-
-Currently exploring:
-
-- AI Agents
-- MCP (Model Context Protocol)
-- RAG Systems
-- Cloud Security
+- AI Agents & MCP (Model Context Protocol)
+- RAG Systems & LLM Pipelines
+- Cloud Security & DevOps
+- Distributed Systems & Advanced System Design
 - AI in Finance
-- DevOps
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,js" />
-</p>
+![Python](https://skillicons.dev/icons?i=python)
+![Java](https://skillicons.dev/icons?i=java)
+![C](https://skillicons.dev/icons?i=c)
+![JavaScript](https://skillicons.dev/icons?i=js)
 
 ### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring,django,fastapi,nodejs" />
-</p>
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![Spring Boot](https://skillicons.dev/icons?i=spring)
+![Django](https://skillicons.dev/icons?i=django)
 
 ### Frontend
+![React](https://skillicons.dev/icons?i=react)
+![HTML5](https://skillicons.dev/icons?i=html)
+![CSS3](https://skillicons.dev/icons?i=css)
+![Tailwind](https://skillicons.dev/icons?i=tailwind)
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,firebase,mysql" />
-</p>
+### Databases
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![Firebase](https://skillicons.dev/icons?i=firebase)
 
 ### AI / ML
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+`ChromaDB` `RAG` `Reinforcement Learning` `MCP`
 
-- PyTorch
-- Scikit-Learn
-- LangChain
-- RAG
-- MCP
-- Computer Vision
-- Reinforcement Learning
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
-</p>
+### Tools & Infrastructure
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Docker](https://skillicons.dev/icons?i=docker)
+![Linux](https://skillicons.dev/icons?i=linux)
+![Postman](https://skillicons.dev/icons?i=postman)
 
 ---
 
-# 🚀 Featured Projects
+## Featured Projects
 
-## 🧠 IntelliSpace
+### 🧠 IntelliSpace — Personalized AI Agent Workspace
+> Multi-agent AI ecosystem with deep workflow automation
 
-An AI-powered productivity workspace built using Multi-Agent Architecture.
+- Engineered a **multi-agent framework** using MCP (Model Context Protocol) for Gmail, Google Calendar, and research automation
+- Built a **RAG pipeline** for high-accuracy document Q&A and knowledge extraction from unstructured data
+- Integrated Tavily, arXiv, and Wikipedia APIs into automated research agents for seamless academic synthesis
+- Applied **Reinforcement Learning** to personalize agent responses and improve interaction relevance over time
 
-### Features
-
-- Gmail Automation
-- Google Calendar Automation
-- RAG Document Chat
-- Research Agent
-- MCP Architecture
-- Reinforcement Learning Personalization
-
-**Tech**
-
-Python • FastAPI • LangChain • ChromaDB • MCP • Vertex AI
+**Stack:** `Python` `FastAPI` `LangChain` `ChromaDB` `MCP` `Vertex AI`
 
 ---
 
-## 🎥 VeriView
+### 🎥 VeriView — AI-Powered Remote Interview Platform
+> Intelligent proctoring meets real-time interviewing
 
-AI-powered remote interview platform with intelligent proctoring.
+> 📄 **Published at *Braincom-2024* International Conference (Microsoft CMT)**
 
-### Features
+- Built a full-stack remote interview platform with secure room-based access and synchronized real-time streaming
+- Engineered a **multi-modal AI proctoring suite** — gaze tracking, object detection, and face recognition via Computer Vision
+- Developed an **NLP-based audio analysis engine** to detect AI-generated responses and plagiarism with high accuracy
+- Wired real-time behavioral insights into a recruiter dashboard with automated scoring and semantic response ranking
 
-- Secure Interview Rooms
-- AI Proctoring
-- Gaze Detection
-- Object Detection
-- Face Detection
-- Audio AI Detection
-- Recruiter Dashboard
-
-**Tech**
-
-Flask • WebRTC • OpenCV • MediaPipe • Whisper • SocketIO
+**Stack:** `Flask` `WebRTC` `OpenCV` `MediaPipe` `Whisper` `Socket.IO`
 
 ---
 
-## 📈 AI Trading Platform
+### 📈 AI Trading Signals Platform — Crypto & Equity Intelligence
+> Real-time market analysis with AI-driven forecasting
 
-Real-time crypto & stock market intelligence platform.
+- Built a full-stack platform ingesting live market feeds for crypto and equity instruments with sub-second refresh
+- Engineered a pipeline covering 5,000+ instruments using Alpha Vantage and Yahoo Finance — deriving 5+ technical indicators (MA, RSI, Volatility) at 95% accuracy
+- Delivered a time-series forecasting model with ~87% directional accuracy and <2.5% RMSE on 30-day windows
+- Wired signals into a low-latency chatbot for conversational insights and algo-trading execution with portfolio guardrails
 
-### Features
-
-- Live Market Data
-- Technical Indicators
-- AI Forecasting
-- Trading Signals
-- Portfolio Insights
-- Chatbot
-
-**Tech**
-
-Spring Boot • Python • PostgreSQL • React • ML
+**Stack:** `Spring Boot` `Python` `PostgreSQL` `React` `ML`
 
 ---
 
-# 🌱 Currently Learning
+## Achievements & Activities
 
-- Advanced System Design
-- Kubernetes
-- AWS
-- Cloud Security
-- AI Agents
-- Distributed Systems
+🏅 **Published VeriView** at *Braincom-2024* International Conference (Microsoft CMT)
 
----
+🎮 **Game Developer** — GedIT Club *(Dec 2024 – May 2025)*
 
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Krishna-yamsalwar&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishna-yamsalwar&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Krishna-yamsalwar&theme=tokyonight"/>
-
-</p>
+🤖 **AI Developer** — Innovsphere *(Jan 2025 – Jun 2025)*
 
 ---
 
-# 🏆 Achievements
+## GitHub Stats
 
-🏅 Published **VeriView** at an International Conference (Microsoft CMT)
+<div align="center">
 
-🎯 Building production-ready AI products
 
-🚀 Passionate about open source and scalable software
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Krishna-yamsalwar&theme=tokyonight&hide_border=true)
 
----
-
-# 🤝 Let's Connect
-
-<p>
-
-<a href="https://www.linkedin.com/in/krishna-yamsalwar-728779336/">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:yamsalwarkrishna@gmail.com">
-<img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
-</a>
-
-</p>
+</div>
 
 ---
 
-⭐ If you like my work, consider starring my repositories!
+<div align="center">
+
+*Always happy to connect, collaborate, or just talk tech — reach out anytime!*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-yamsalwar-728779336/)
+[![Email](https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:yamsalwarkrishna@gmail.com)
+
+⭐ If something I've built helped you, a star means a lot!
+
+</div>
